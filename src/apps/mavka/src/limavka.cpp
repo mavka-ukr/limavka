@@ -66,10 +66,6 @@ int pristriy_mavky_dlclose(void* dl) {
     static_cast<App*>(апп)->canvas->drawRect(ікс, ігр, вис, шир, колір);
 }
 
-ніщо лімавка_полотно_колір565(адреса апп, п8 ч, п8 з, п8 с) {
-    static_cast<App*>(апп)->canvas->color565(ч, з, с);
-}
-
 ніщо лімавка_полотно_коло(адреса апп, ціле ікс, ціле ігр, ціле р, природне колір) {
     static_cast<App*>(апп)->canvas->drawCircle(ікс, ігр, р, колір);
 }
@@ -80,6 +76,10 @@ int pristriy_mavky_dlclose(void* dl) {
 
 ніщо лімавка_полотно_лінія(адреса апп, ціле ікс0, ціле ігр0, ціле ікс1, ціле ігр1, природне колір) {
     static_cast<App*>(апп)->canvas->drawLine(ікс0, ігр0, ікс1, ігр1, колір);
+}
+
+ніщо лімавка_колір_в565(адреса апп, п8 ч, п8 з, п8 с) {
+    static_cast<App*>(апп)->canvas->color565(ч, з, с);
 }
 
 static const uint8_t* fonts[] = {
